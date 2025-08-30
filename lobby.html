@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lobby - Selo Turismo</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Tela inteira */
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      font-family: Arial, sans-serif;
+      cursor: pointer;
+      color: white;
+    }
+
+    /* Conteúdo central */
+    .lobby-container {
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .lobby-container h1 {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #ffd700;
+    }
+
+    .lobby-container p {
+      font-size: 18px;
+      opacity: 0.8;
+    }
+
+    /* Efeito suave */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body onclick="entrarSite()">
+  <div class="lobby-container">
+    <h1>🌍 Bem-vindo ao Selo Turismo</h1>
+    <p>Clique em qualquer lugar para entrar</p>
+  </div>
+
+  <script>
+    function entrarSite() {
+      window.location.href = "SELO_INIT.html";
+    }
+  </script>
+</body>
+</html>
